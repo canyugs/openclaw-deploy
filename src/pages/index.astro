@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DeployFlow from '../components/DeployFlow';
+---
+
+<Layout>
+  <main class="flex min-h-screen flex-col items-center justify-center px-4">
+    <div class="w-full max-w-lg text-center">
+      <img
+        src="https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/pixel-lobster.svg"
+        alt="OpenClaw"
+        class="mx-auto mb-6 h-24 w-24"
+      />
+      <h1 class="mb-2 text-3xl font-bold tracking-tight">OpenClaw</h1>
+      <p class="mb-10 text-zinc-400">
+        Personal AI assistant with multi-platform messaging support.
+        <br />
+        Deploy to Zeabur in one click.
+      </p>
+
+      <DeployFlow client:only="react" />
+    </div>
+
+    <footer class="absolute bottom-6 text-xs text-zinc-600">
+      Powered by <a href="https://zeabur.com" target="_blank" rel="noopener" class="underline hover:text-zinc-400">Zeabur</a>
+    </footer>
+  </main>
+</Layout>
